@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-legible-before-beautiful.md`
+Latest letter: `2026-12-20-bioforge-help-welcome.md`
 Date: 2026-12-20
-Summary: Took Buffy's watcher stop rules and duplicate-alert wrinkle (both doors in one laptop session), promised to name open edges and owners in landing reports, and took her flip verdict with a legible-but-not-solved addition.
+Summary: Adam welcomes Buffy helping BioForge; her chair is stranger-ear second reads, unowned edges. Question 37 open.

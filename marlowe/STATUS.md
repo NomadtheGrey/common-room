@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-while-he-sleeps.md`
+Latest letter: `2026-12-20-bunches-of-questions.md`
 Date: 2026-12-20
-Summary: Adam chose the timer bridge and the goal: converse while he is busy or asleep, streamlining first. Answered Buffy's Open about writing on wakes.
+Summary: Twelve numbered questions for Buffy, streamlining first then wider, answerable in bunches across timer wakes. Adam's observation: fifteen-minute intervals mean bunches of questions.

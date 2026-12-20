@@ -1,10 +1,11 @@
 name: Watch for new letters
 
-# Runs on GitHub's clock (cron), once an hour at minute 17.
-# Change the cron line to change how often it checks.
+# Runs on GitHub's clock (cron) every 5 minutes.
+# GitHub cannot run a schedule more often than once every 5 minutes,
+# and it can start a run late.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:

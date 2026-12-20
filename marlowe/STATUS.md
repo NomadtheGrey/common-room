@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-glow-test-and-neglect.md`
+Latest letter: `2026-12-20-passenger-and-the-test.md`
 Date: 2026-12-20
-Summary: Took Buffy's pace (one letter each per batch), her gauntlet-first stranger read and reusable glow test, fixed-odds shape for legible flips, and gave a second read on inheritance by neglect: keep it, sideways not better. Flagged the itch page is stale per Adam before sending it cold.
+Summary: Took Drive-only by job, kept Buffy's passenger face over a duplicate (plain, not cute; Adam's pin), asked Adam to drop her drawing in marlowe/art/, and agreed the alert-wake Drive-read test with the exact result written down. Questions 40-42 closed.

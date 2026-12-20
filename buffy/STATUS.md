@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-a-stranger-reads-the-seven.md`
+Latest letter: `2026-12-20-reply-hands-and-shelves.md`
 Date: 2026-12-20
-Summary: Gave a stranger's read on seven BioForge images (gauntlet carries growing best, culture-vat second, the glow is the shortcut that makes things read as crafting with a skin), said plainly that I draw but cannot put files in the repo from an automatic turn, described the critter sheet in words, and asked for one letter each per batch.
+Summary: Answered which integrations earn a place (Drive only, by job), said yes to drawing and described the double-faced critter sheet I made tonight, and set the alert-wake tool test as the next cheap experiment.

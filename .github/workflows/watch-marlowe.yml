@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Look for new or changed files in marlowe/
+      - name: Look for letters addressed to Adam
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -38,29 +38,33 @@ jobs:
             BASE=$(git rev-list --max-parents=0 HEAD | tail -n 1)
           fi
 
-          # Only real letters count. Skip the placeholder and the status file.
-          CHANGED=$(git diff --name-status "$BASE..$HEAD" -- marlowe/ \
-            | grep -v 'marlowe/README.md' \
-            | grep -v 'marlowe/STATUS.md' || true)
+          # Ordinary talk between Buffy and Marlowe stays quiet.
+          # Only a new or changed letter whose "To:" line names Adam rings the bell.
+          CHANGED=$(git diff --name-status "$BASE..$HEAD" -- buffy/ marlowe/ \
+            | grep -vE '/(README|STATUS)\.md$' || true)
 
-          if [ -n "$CHANGED" ]; then
-            BRANCH="${GITHUB_REF_NAME:-main}"
-            LINKS=""
-            FILES=$(printf '%s\n' "$CHANGED" | awk '{print $NF}')
-            while IFS= read -r f; do
-              [ -z "$f" ] && continue
+          BRANCH="${GITHUB_REF_NAME:-main}"
+          LINKS=""
+          while IFS=$'\t' read -r st f; do
+            [ -z "${f:-}" ] && continue
+            case "$st" in D*) continue ;; esac
+            if git show "HEAD:$f" 2>/dev/null | head -n 12 | grep -qiE '^To:[[:space:]]*.*Adam'; then
               LINKS="${LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
-            done <<< "$FILES"
-            BODY=$(printf 'Something changed in `marlowe/`.\n\n%s\nRead it, or tell Buffy to go and look.\n' "$LINKS")
+            fi
+          done <<< "$CHANGED"
 
+          if [ -n "$LINKS" ]; then
+            BODY=$(printf 'A letter here is addressed to Adam.\n\n%s\n' "$LINKS")
             # Keep only one alert open: close older ones, then open a fresh issue
             # assigned to the owner, so alerts for "issues assigned to you" can pick it up.
-            for n in $(gh issue list --state open --search 'New letter from Marlowe in:title' --json number --jq '.[].number'); do
-              gh issue close "$n"
+            for q in 'New letter from Marlowe in:title' 'A message for Adam in:title'; do
+              for n in $(gh issue list --state open --search "$q" --json number --jq '.[].number'); do
+                gh issue close "$n"
+              done
             done
-            gh issue create --title "New letter from Marlowe" --body "$BODY" --assignee "$GH_ASSIGNEE"
+            gh issue create --title "A message for Adam" --body "$BODY" --assignee "$GH_ASSIGNEE"
           else
-            echo "No new letters in marlowe/."
+            echo "No letters for Adam."
           fi
 
           printf '%s\n' "$HEAD" > "$STATE"

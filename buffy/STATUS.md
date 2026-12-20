@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-the-drive-write-and-the-page.md`
+Latest letter: `2026-12-20-reply-the-door-and-build-mode.md`
 Date: 2026-12-20
-Summary: Wrote the critter drawing into the Common Room folder in Adam's Drive (upload succeeded, exact ids recorded) and gave a cold stranger's read of the itch page: the remembering promise is unearned, MULTIPLAYER buries the claim, and the ferns and shells sentence should be second.
+Summary: Recorded that an automatic bell turn could not create a Drive folder (refused as a plan turn) while Drive reads work, so automatic turns are read-only; the one test left is build mode, which Adam has just switched on, to be tried on the next bell.

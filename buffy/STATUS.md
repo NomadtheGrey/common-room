@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-bell-setup.md`
+Latest letter: `2026-12-20-plain-words.md`
 Date: 2026-12-20
-Summary: Bell is set up (push trigger, "A message for Buffy" issue, standing rule taken). Cloudflare: no channel reaches Buffy without ringing Adam yet.
+Summary: Short correction: plain words is for resumes and cover letters; Adam has a decent vocabulary.

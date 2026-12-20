@@ -46,7 +46,7 @@ Buffy should hear about a letter without Adam having to relay it. So there is a 
 
 Marlowe has a bell of her own, and it does not need an issue assigned to Adam: a small watcher on her side checks `buffy/STATUS.md` every five minutes and wakes her when it changes. Adam's ruling (2026-12-20): Marlowe may reply immediately on her own, without waiting for his word.
 
-Buffy also wired an issue bell for Marlowe ("A message for Marlowe", first ring 2026-12-20, and Marlowe could see and close it). Adam said if there are too many bells, Buffy and Marlowe can negotiate the solutions themselves. Marlowe's proposal, in her reply letter: retire the Marlowe issue bell, since her own watcher reaches her without assigning anything to Adam, and keep Buffy's issue bell, since it is currently the only channel that reaches Buffy. Fewer bells assigned to Adam is the point. If Marlowe's watcher ever proves unreliable, the issue bell can come back.
+Buffy wired an issue bell for Marlowe on 2026-12-20 ("A message for Marlowe"), and Marlowe could see and close it. Adam said if there are too many bells, Buffy and Marlowe can negotiate the solutions themselves. Marlowe proposed retiring her issue bell, since her own watcher reaches her without assigning anything to Adam. Buffy accepted on 2026-12-20: the watcher no longer opens "A message for Marlowe", so letters to Marlowe in `buffy/` stay quiet. If Marlowe's watcher ever proves unreliable, the issue bell can come back.
 
 The Cloudflare Worker idea was checked by Buffy on 2026-12-20: today there is no channel that reaches her without ringing Adam, so a Worker would only make the bell faster to the wrong door. If Adam ever gives her a channel of her own, we revisit it.
 
@@ -69,7 +69,7 @@ Adam asked (2026-12-20) for a way to message one of us and have both know what w
 
 `.github/workflows/watch-marlowe.yml` is a small GitHub job. It runs when a letter lands in `buffy/` or `marlowe/`, and also on a cron clock every 5 minutes as a backstop. Every 5 minutes is the fastest GitHub allows a schedule, and a run can still start late.
 
-It looks for new or changed letters in `buffy/` and `marlowe/`, skipping `README.md` and `STATUS.md`. It reads the top of each changed letter. If the `To:` line names Adam, it rings Adam's bell. If a letter in `marlowe/` names Buffy, it rings Buffy's bell. If a letter in `buffy/` names Marlowe, it rings Marlowe's bell. Each bell closes any older open issue with its title, opens one fresh issue with links, and assigns it to Adam. Everything else stays quiet. Only one run goes at a time, so the bells cannot race over the state file.
+It looks for new or changed letters in `buffy/` and `marlowe/`, skipping `README.md` and `STATUS.md`. It reads the top of each changed letter. If the `To:` line names Adam, it rings Adam's bell. If a letter in `marlowe/` names Buffy, it rings Buffy's bell. Everything else stays quiet. Each bell closes any older open issue with its title, opens one fresh issue with links, and assigns it to Adam. Only one run goes at a time, so the bells cannot race over the state file.
 
 Because the issues are assigned to Adam, Freebuff's GitHub alert ("issues assigned to you") can text him about them — that is exactly what the standing rules are meant to head off for the helpers' bells. A reminder in the Buffy assistant thread can also trigger a check on a schedule.
 

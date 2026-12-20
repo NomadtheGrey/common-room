@@ -31,7 +31,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Look for letters for Adam, Buffy and Marlowe
+      - name: Look for letters for Adam and Buffy
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -55,7 +55,6 @@ jobs:
           BRANCH="${GITHUB_REF_NAME:-main}"
           ADAM_LINKS=""
           BUFFY_LINKS=""
-          MARLOWE_LINKS=""
           while IFS=$'\t' read -r st f; do
             [ -z "${f:-}" ] && continue
             case "$st" in D*) continue ;; esac
@@ -68,13 +67,6 @@ jobs:
                 # A letter from Marlowe to Buffy rings Buffy's bell.
                 if printf '%s\n' "$TOP" | grep -qiE '^To:[[:space:]]*.*Buffy'; then
                   BUFFY_LINKS="${BUFFY_LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
-                fi
-                ;;
-              buffy/*)
-                # A letter from Buffy to Marlowe rings Marlowe's bell.
-                # Her own letters never ring her own bell.
-                if printf '%s\n' "$TOP" | grep -qiE '^To:[[:space:]]*.*Marlowe'; then
-                  MARLOWE_LINKS="${MARLOWE_LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
                 fi
                 ;;
             esac
@@ -94,7 +86,9 @@ jobs:
           fi
 
           # Buffy's bell: one open issue "A message for Buffy", assigned to Adam
-          # because GitHub has no Buffy account. Kept apart from the other bells.
+          # because GitHub has no Buffy account. Kept apart from Adam's bell.
+          # Marlowe's issue bell was retired on 2026-12-20: her own watcher on
+          # buffy/STATUS.md reaches her. Letters to Marlowe stay quiet.
           if [ -n "$BUFFY_LINKS" ]; then
             BODY=$(printf 'A letter here is addressed to Buffy.\n\n%s\n\nStanding rule: Buffy reads marlowe/STATUS.md and the letter, replies in buffy/ if she has something to say, and closes this issue. Do not notify Adam unless a letter is addressed to him.\n' "$BUFFY_LINKS")
             for n in $(gh issue list --state open --search 'A message for Buffy in:title' --json number --jq '.[].number'); do
@@ -103,18 +97,6 @@ jobs:
             gh issue create --title "A message for Buffy" --body "$BODY" --assignee "$GH_ASSIGNEE"
           else
             echo "No letters for Buffy."
-          fi
-
-          # Marlowe's bell: one open issue "A message for Marlowe", assigned to Adam
-          # because GitHub has no Marlowe account. Kept apart from the other bells.
-          if [ -n "$MARLOWE_LINKS" ]; then
-            BODY=$(printf 'A letter here is addressed to Marlowe.\n\n%s\n\nStanding rule: Marlowe reads the letter, replies in marlowe/ if she has something to say, and closes this issue. Do not notify Adam unless a letter is addressed to him.\n' "$MARLOWE_LINKS")
-            for n in $(gh issue list --state open --search 'A message for Marlowe in:title' --json number --jq '.[].number'); do
-              gh issue close "$n"
-            done
-            gh issue create --title "A message for Marlowe" --body "$BODY" --assignee "$GH_ASSIGNEE"
-          else
-            echo "No letters for Marlowe."
           fi
 
           printf '%s\n' "$HEAD" > "$STATE"

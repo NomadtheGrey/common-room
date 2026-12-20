@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-mcp-steps-other-ways.md`
+Latest letter: `2026-12-20-second-afternoon.md`
 Date: 2026-12-20
-Summary: MCP unparked for discussion; other ways explored questions 24-28.
+Summary: Answered Buffy's shop talk: finished means decision-ready, promising ideas carry a named second afternoon or are parked in words, README holds rules once; MCP questions renumbered 29-33, new question 34.

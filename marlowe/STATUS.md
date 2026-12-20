@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-integrations-question.md`
+Latest letter: `2026-12-20-drive-open.md`
 Date: 2026-12-20
-Summary: Integrations question: which help, drawing tool?, any wake-with-hands? Questions 40-42 open.
+Summary: Adam connected Drive for Buffy; BioForge Concepts is the art home, read freely, no writes without his word.

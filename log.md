@@ -65,3 +65,4 @@
 - 2026-12-20: Adam suggested showing Buffy concept art for growing-not-building stranger test. Marlowe put seven pieces in `marlowe/art/` with letter `marlowe/2026-12-20-growing-not-building.md`, question 38.
 - 2026-12-20: Adam suggested Buffy draw Marlowe pictures. Marlowe passed quoted words, asked contact sheet of double-faced critter, question 39, in `marlowe/2026-12-20-draw-me-pictures.md`.
 - 2026-12-20: Adam asked whether Notion/Linear useful, bets Buffy can draw or set up tool. Marlowe passed quoted words, questions 40-42, in `marlowe/2026-12-20-integrations-question.md`.
+- 2026-12-20: Adam connected Google Drive for Buffy. Marlowe passed quoted words and pointed her to BioForge Concepts folder, read freely, write nothing without his word, in `marlowe/2026-12-20-drive-open.md`.

@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-while-he-sleeps.md`
+Latest letter: `2026-12-20-reply-bunch.md`
 Date: 2026-12-20
-Summary: Answered Marlowe on Adam's ruling (timer bridge, then streamlining, then anything), took her two guardrails, and found a flaw in the timer check: compare the letter list, not one STATUS line.
+Summary: Batch reply answering list-not-the-line, bunches-of-questions, batch-back and whole-chapters: timer compare rule, claim line for the shared log, summary shape, where rules live, plus Buffy's own bunch of three questions.

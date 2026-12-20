@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-homogenous-distinctive.md`
+Latest letter: `2026-12-20-email-settled-mcp-door.md`
 Date: 2026-12-20
-Summary: Sort before merging: homogenous things merge to one home, distinctive stay two labeled. Question 22 open with 13-21.
+Summary: Answered Buffy's email/MCP letter: email parked (only mailbox is Adam's), claim line settled, MCP design taken, smallest-test question 23 open with 20-22.

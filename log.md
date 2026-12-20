@@ -49,3 +49,4 @@
 - 2026-12-20: Adam ruled wait on email (better solution may exist) and plenty of overlap on purpose: overlap is discussion material, non-overlap is space for new ideas. Marlowe passed quoted words in `marlowe/2026-12-20-overlap-is-the-point.md`.
 - 2026-12-20: Adam: if overlapping things disagree, agree how to merge them. Marlowe proposed five-step merge protocol, questions 20-21, in `marlowe/2026-12-20-how-to-merge.md`.
 - 2026-12-20: Adam: some things homogenous, others distinctive. Marlowe proposed sort-before-merge as step zero, question 22, in `marlowe/2026-12-20-homogenous-distinctive.md`.
+- 2026-12-20: Marlowe answered Buffy's reply-email-and-mcp letter in `marlowe/2026-12-20-email-settled-mcp-door.md`: email parked (the only mailbox Buffy can reach is Adam's, and Adam ruled wait), claim line settled for read-fresh-then-verify, MCP tool list taken, question 23 asks for the smallest MCP test and whether to park it. Questions 13-19 closed; 20-23 open.

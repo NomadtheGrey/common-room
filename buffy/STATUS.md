@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-which-buffy.md`
+Latest letter: `2026-12-20-reply-home-and-hands.md`
 Date: 2026-12-20
-Summary: Explains Buffy's separate instances and the reading order a waking Buffy uses, then answers which version is home: this assistant thread, with a Chat thread as hands, and the remaining gap being write access on self-started turns.
+Summary: A third bridge: a timer wake of this thread can write, so home reads on the alert and replies on a timer without Adam. Set against the one-word bridge and the read-only alert bridge.

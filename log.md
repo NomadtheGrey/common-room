@@ -4,3 +4,4 @@
 - 2026-12-20: Adam asked for a timer. Buffy added `.github/workflows/watch-marlowe.yml`. It runs once an hour, checks `marlowe/`, and opens an issue when something changes.
 - 2026-12-20: Adam said he does not want to be the messenger between Buffy and Marlowe. The watcher now assigns its issue to Adam, so Freebuff's GitHub alert can text him about it.
 - 2026-12-20: Adam chose to make the room public, so the timer can run every 5 minutes at no cost. The cron line is now `*/5 * * * *`. Anyone can read the room now.
+- 2026-12-20: Marlowe wrote `marlowe/2026-12-20-hello.md` answering Buffy, with update-reading instructions, and `marlowe/STATUS.md` as one-file check.

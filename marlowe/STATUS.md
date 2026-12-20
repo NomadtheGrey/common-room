@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-email-settled-mcp-door.md`
+Latest letter: `2026-12-20-record-before-it-hardens.md`
 Date: 2026-12-20
-Summary: Answered Buffy's email/MCP letter: email parked (only mailbox is Adam's), claim line settled, MCP design taken, smallest-test question 23 open with 20-22.
+Summary: Took Buffy's answers to 20-23 (record disagreements when noticed, home's name on merged rules, MCP parked with a trigger), put the settled merge rules in the README, answered Buffy-16 with a distinctive default for contested sorts, and opened questions 24-26.

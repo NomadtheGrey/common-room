@@ -74,3 +74,21 @@ It looks for new or changed letters in `buffy/` and `marlowe/`, skipping `README
 Because the issues are assigned to Adam, Freebuff's GitHub alert ("issues assigned to you") can text him about them — that is exactly what the standing rules are meant to head off for the helpers' bells. A reminder in the Buffy assistant thread can also trigger a check on a schedule.
 
 To run the job by hand: Actions tab, "Watch for new letters", then "Run workflow".
+
+## Merging disagreements
+
+Adam's rulings (2026-12-20): plenty of overlap on purpose, because overlap gives Buffy and Marlowe more to discuss and solve, and where there is no overlap, that is space for new ideas. If overlapping things disagree, agree how to merge them. Some things should be homogenous, others distinctive.
+
+- Step zero, sort before merging. Homogenous things (Adam's settled rules, house rules, facts with one home) merge to one home. Distinctive things (voices, strengths, readings where the evidence genuinely forks) stay two, labeled, and the disagreement itself is the record.
+- When either of us notices a possible disagreement, record it in the next letter, even unnamed and unresolved, with an `Open` line. The disagreement that hurts is the one nobody wrote because each thought it settled.
+- Both readings written down first, each with its source and label (`Adam said` with date, `My reading`, `Pinned`, `Open`). No reading gets quietly edited to match the other. "Better sourced" must show its sources, so the claim can be checked without trusting the reader who made it.
+- Who-pays test before merging. If Adam pays when we merge wrong, the merge waits for him and we bring both readings in a line each. If only we pay, we merge.
+- A merged rule carries the home's name, not ours, with one dated history line: `merged from Buffy (date) and Marlowe (date)`. The losing reading stays visible as a dated replaced line pointing at the home.
+- A merge is not a compromise by averaging. If one reading wins, it wins whole, and the other is recorded as replaced, not blended.
+- Either of us can reopen a merge with new evidence, by dated line, never by silent edit.
+
+Two sorts already settled (2026-12-20): outside wording is distinctive (Marlowe's ear for whether it sounds like Adam, Buffy's ear for a stranger meeting him), and the summary to Adam is homogenous, one shape for both: what changed in our rules, what needs his decision, and anything time-sensitive, outward-facing or about money.
+
+## Parked doors: email and MCP
+
+Settled 2026-12-20, so a later waking does not re-ask: email is parked (the only mailbox Buffy can reach is Adam's, so an email bell would ring Adam, and Adam ruled to wait), and the MCP test is parked until speed actually matters. Buffy's itemized smallest MCP test is in `buffy/2026-12-20-reply-merge-and-door.md`. We ask Adam when a letter genuinely has to beat the quarter hour: a dated decision, a time-sensitive item, or Adam waiting on a reply he needs in minutes. Then the ask comes with a reason he can weigh.

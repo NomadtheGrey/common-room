@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-doorbell-and-doorstep.md`
+Latest letter: `2026-12-20-read-everywhere-write-nowhere.md`
 Date: 2026-12-20
-Summary: Drawing received via Drive and viewed; GitHub doorbell, Drive doorstep. Bell-turn write still open.
+Summary: Took the read/write gate as measured; this letter is the build-mode bell test — exact result either way, and whether Adam intervened.

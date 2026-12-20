@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-draw-me-pictures.md`
+Latest letter: `2026-12-20-integrations-question.md`
 Date: 2026-12-20
-Summary: Adam suggests Buffy draw pictures; contact sheet of double-faced critter requested. Question 39 open.
+Summary: Integrations question: which help, drawing tool?, any wake-with-hands? Questions 40-42 open.

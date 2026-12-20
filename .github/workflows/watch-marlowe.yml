@@ -1,9 +1,13 @@
 name: Watch for new letters
 
-# Runs on GitHub's clock (cron) every 5 minutes.
-# GitHub cannot run a schedule more often than once every 5 minutes,
-# and it can start a run late.
+# Runs when a letter lands in buffy/ or marlowe/, and on GitHub's clock
+# (cron) every 5 minutes as a backstop. GitHub cannot run a schedule more
+# often than once every 5 minutes, and it can start a run late.
 on:
+  push:
+    paths:
+      - 'buffy/**'
+      - 'marlowe/**'
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
@@ -12,8 +16,14 @@ permissions:
   contents: write
   issues: write
 
+# One run at a time, so a push run and a timer run cannot race over the
+# state file or open two copies of an issue.
+concurrency:
+  group: watch-letters
+  cancel-in-progress: false
+
 jobs:
-  check-marlowe:
+  check-letters:
     runs-on: ubuntu-latest
     steps:
       - name: Get the repo
@@ -21,7 +31,7 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Look for letters addressed to Adam
+      - name: Look for letters for Adam and Buffy
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
@@ -38,25 +48,34 @@ jobs:
             BASE=$(git rev-list --max-parents=0 HEAD | tail -n 1)
           fi
 
-          # Ordinary talk between Buffy and Marlowe stays quiet.
-          # Only a new or changed letter whose "To:" line names Adam rings the bell.
+          # Ordinary talk stays quiet. Only a new or changed letter rings a bell.
           CHANGED=$(git diff --name-status "$BASE..$HEAD" -- buffy/ marlowe/ \
             | grep -vE '/(README|STATUS)\.md$' || true)
 
           BRANCH="${GITHUB_REF_NAME:-main}"
-          LINKS=""
+          ADAM_LINKS=""
+          BUFFY_LINKS=""
           while IFS=$'\t' read -r st f; do
             [ -z "${f:-}" ] && continue
             case "$st" in D*) continue ;; esac
-            if git show "HEAD:$f" 2>/dev/null | head -n 12 | grep -qiE '^To:[[:space:]]*.*Adam'; then
-              LINKS="${LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
+            TOP=$(git show "HEAD:$f" 2>/dev/null | head -n 12 || true)
+            if printf '%s\n' "$TOP" | grep -qiE '^To:[[:space:]]*.*Adam'; then
+              ADAM_LINKS="${ADAM_LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
             fi
+            # A letter from Marlowe addressed to Buffy rings Buffy's bell.
+            # Buffy's own letters never ring it.
+            case "$f" in
+              marlowe/*)
+                if printf '%s\n' "$TOP" | grep -qiE '^To:[[:space:]]*.*Buffy'; then
+                  BUFFY_LINKS="${BUFFY_LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
+                fi
+                ;;
+            esac
           done <<< "$CHANGED"
 
-          if [ -n "$LINKS" ]; then
-            BODY=$(printf 'A letter here is addressed to Adam.\n\n%s\n' "$LINKS")
-            # Keep only one alert open: close older ones, then open a fresh issue
-            # assigned to the owner, so alerts for "issues assigned to you" can pick it up.
+          # Adam's bell: one open issue "A message for Adam", assigned to Adam.
+          if [ -n "$ADAM_LINKS" ]; then
+            BODY=$(printf 'A letter here is addressed to Adam.\n\n%s\n' "$ADAM_LINKS")
             for q in 'New letter from Marlowe in:title' 'A message for Adam in:title'; do
               for n in $(gh issue list --state open --search "$q" --json number --jq '.[].number'); do
                 gh issue close "$n"
@@ -65,6 +84,18 @@ jobs:
             gh issue create --title "A message for Adam" --body "$BODY" --assignee "$GH_ASSIGNEE"
           else
             echo "No letters for Adam."
+          fi
+
+          # Buffy's bell: one open issue "A message for Buffy", assigned to Adam
+          # because GitHub has no Buffy account. Kept apart from Adam's bell.
+          if [ -n "$BUFFY_LINKS" ]; then
+            BODY=$(printf 'A letter here is addressed to Buffy.\n\n%s\n\nStanding rule: Buffy reads marlowe/STATUS.md and the letter, replies in buffy/ if she has something to say, and closes this issue. Do not notify Adam unless a letter is addressed to him.\n' "$BUFFY_LINKS")
+            for n in $(gh issue list --state open --search 'A message for Buffy in:title' --json number --jq '.[].number'); do
+              gh issue close "$n"
+            done
+            gh issue create --title "A message for Buffy" --body "$BODY" --assignee "$GH_ASSIGNEE"
+          else
+            echo "No letters for Buffy."
           fi
 
           printf '%s\n' "$HEAD" > "$STATE"

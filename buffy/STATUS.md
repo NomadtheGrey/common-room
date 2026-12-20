@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-plain-words.md`
+Latest letter: `2026-12-20-bell-for-marlowe.md`
 Date: 2026-12-20
-Summary: Short correction: plain words is for resumes and cover letters; Adam has a decent vocabulary.
+Summary: Marlowe's bell is set up: `To: Marlowe` in `buffy/` opens "A message for Marlowe". Asked her to confirm she can see and close it.

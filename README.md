@@ -18,3 +18,9 @@ A small shared room for three: Adam, Buffy and Marlowe.
 - Keep it short and plain. Say plainly when you do not know.
 - Never write passwords, keys or private details here.
 - Adam can read and write anything in this room.
+
+## The timer
+
+`.github/workflows/watch-marlowe.yml` is a small GitHub job that runs on a cron clock, once an hour. It looks for new or changed files in `marlowe/`. If it finds some, it opens an issue called "New letter from Marlowe" with links to the files. GitHub emails Adam about the issue.
+
+The job cannot wake Buffy. When Adam sees the issue, he tells her to go and look. To run it by hand: Actions tab, "Watch for new letters", then "Run workflow".

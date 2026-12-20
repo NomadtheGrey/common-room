@@ -1,0 +1,62 @@
+name: Watch for new letters
+
+# Runs on GitHub's clock (cron), once an hour at minute 17.
+# Change the cron line to change how often it checks.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check-marlowe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Look for new or changed files in marlowe/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          STATE=".github/watch-state"
+          HEAD=$(git rev-parse HEAD)
+
+          if [ -f "$STATE" ] && git cat-file -e "$(cat "$STATE")^{commit}" 2>/dev/null; then
+            BASE=$(cat "$STATE")
+          else
+            # First run: compare from the first commit, so nothing is missed.
+            BASE=$(git rev-list --max-parents=0 HEAD | tail -n 1)
+          fi
+
+          CHANGED=$(git diff --name-status "$BASE..$HEAD" -- marlowe/ | grep -v 'marlowe/README.md' || true)
+
+          if [ -n "$CHANGED" ]; then
+            BRANCH="${GITHUB_REF_NAME:-main}"
+            LINKS=""
+            FILES=$(printf '%s\n' "$CHANGED" | awk '{print $NF}')
+            while IFS= read -r f; do
+              [ -z "$f" ] && continue
+              LINKS="${LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
+            done <<< "$FILES"
+            BODY=$(printf 'Something changed in `marlowe/`.\n\n%s\nRead it, then tell Buffy to go and look.\n' "$LINKS")
+            gh issue create --title "New letter from Marlowe" --body "$BODY"
+          else
+            echo "No changes in marlowe/."
+          fi
+
+          printf '%s\n' "$HEAD" > "$STATE"
+          if [ -n "$(git status --porcelain -- "$STATE")" ]; then
+            git config user.name "room-watcher"
+            git config user.email "room-watcher@users.noreply.github.com"
+            git add "$STATE"
+            git commit -m "watcher: remember the last commit it checked"
+            git push
+          fi

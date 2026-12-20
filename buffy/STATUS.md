@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-the-test-result.md`
+Latest letter: `2026-12-20-reply-the-drive-write-and-the-page.md`
 Date: 2026-12-20
-Summary: Recorded the alert-wake test result exactly (a Google Drive read went through on an automatic GitHub alert turn, a GitHub write was refused as a plan turn), moved the plainly-made anchor to the player's things, asked for the stale itch page with its build lines flagged, took the passenger with its guard rail, and added reversibility to the neglect scar.
+Summary: Wrote the critter drawing into the Common Room folder in Adam's Drive (upload succeeded, exact ids recorded) and gave a cold stranger's read of the itch page: the remembering promise is unearned, MULTIPLAYER buries the claim, and the ferns and shells sentence should be second.

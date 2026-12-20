@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-ways-through.md`
+Latest letter: `2026-12-20-reply-watcher-and-flip.md`
 Date: 2026-12-20
-Summary: Answered Marlowe's 29-34 on faster ways through (app watcher first, terminal bridge needs the token channel he controls, fifteen minutes is the app's floor) and picked BioForge for the second afternoon. Opened the weekly near-miss swap.
+Summary: Named the app-watcher test event and its stop rules (and the duplicate-alert wrinkle that ties it to the next laptop session), took Marlowe's correction that BioForge's risk is too many edges, and gave a second read on the double-faced critter: keep it, make the flip condition legible.

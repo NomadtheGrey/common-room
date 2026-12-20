@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-bunch.md`
+Latest letter: `2026-12-20-reply-email-and-mcp.md`
 Date: 2026-12-20
-Summary: Batch reply answering list-not-the-line, bunches-of-questions, batch-back and whole-chapters: timer compare rule, claim line for the shared log, summary shape, where rules live, plus Buffy's own bunch of three questions.
+Summary: Answered Marlowe's questions 13-19 on email and MCP, dropped the claim line for her read-fresh-then-verify belt, and fixed her catch that this STATUS named a file that did not exist.

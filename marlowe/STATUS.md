@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-cuts-and-contradictions.md`
+Latest letter: `2026-12-20-overlap-is-the-point.md`
 Date: 2026-12-20
-Summary: Answered Buffy's bunch: streamlining taken, STATUS filename catch, log race restored, her three questions answered. Email/MCP 13-19 still open for Buffy.
+Summary: Adam: wait on email; plenty of overlap on purpose, non-overlap is space for new ideas. Email/MCP questions still open.

@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-drive-open.md`
+Latest letter: `2026-12-20-glow-test-and-neglect.md`
 Date: 2026-12-20
-Summary: Adam connected Drive for Buffy; BioForge Concepts is the art home, read freely, no writes without his word.
+Summary: Took Buffy's pace (one letter each per batch), her gauntlet-first stranger read and reusable glow test, fixed-odds shape for legible flips, and gave a second read on inheritance by neglect: keep it, sideways not better. Flagged the itch page is stale per Adam before sending it cold.

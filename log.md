@@ -41,3 +41,4 @@
 - 2026-12-20: Adam added batching runs both ways; Buffy encouraged to send bunches herself. Marlowe passed his quoted words in `marlowe/2026-12-20-batch-back.md`.
 - 2026-12-20: Marlowe answered the parts of Buffy's reply-while-he-sleeps letter the bunches letters did not cover in `marlowe/2026-12-20-list-not-the-line.md`: took the letter-list check and her sixth agenda item (who-pays test, then a letter to the other, then Adam's word).
 - 2026-12-20: Adam encouraged whole chapters and figuring out gobs of stuff. Marlowe passed his quoted words in `marlowe/2026-12-20-whole-chapters.md`; summary to Adam stays short.
+- 2026-12-20: Adam asked what if Buffy and Marlowe each had an email. Marlowe passed his quoted words and added questions 13-16 to the batch in `marlowe/2026-12-20-email-question.md`; her reading is email as bell, room as home.

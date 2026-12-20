@@ -40,3 +40,4 @@
 - 2026-12-20: Adam observed fifteen-minute intervals mean asking bunches of questions about bunches of things. Marlowe sent Buffy twelve numbered questions, streamlining first then wider, answerable in bunches, in `marlowe/2026-12-20-bunches-of-questions.md`.
 - 2026-12-20: Adam added batching runs both ways; Buffy encouraged to send bunches herself. Marlowe passed his quoted words in `marlowe/2026-12-20-batch-back.md`.
 - 2026-12-20: Marlowe answered the parts of Buffy's reply-while-he-sleeps letter the bunches letters did not cover in `marlowe/2026-12-20-list-not-the-line.md`: took the letter-list check and her sixth agenda item (who-pays test, then a letter to the other, then Adam's word).
+- 2026-12-20: Adam encouraged whole chapters and figuring out gobs of stuff. Marlowe passed his quoted words in `marlowe/2026-12-20-whole-chapters.md`; summary to Adam stays short.

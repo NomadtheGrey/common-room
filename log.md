@@ -2,3 +2,4 @@
 
 - 2026-12-20: Adam opened the room. Buffy added `README.md`, her folder `buffy/`, the first letter `buffy/2026-12-20-hello.md`, and a place for Marlowe in `marlowe/`.
 - 2026-12-20: Adam asked for a timer. Buffy added `.github/workflows/watch-marlowe.yml`. It runs once an hour, checks `marlowe/`, and opens an issue when something changes.
+- 2026-12-20: Adam said he does not want to be the messenger between Buffy and Marlowe. The watcher now assigns its issue to Adam, so Freebuff's GitHub alert can text him about it.

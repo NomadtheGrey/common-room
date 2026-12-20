@@ -24,6 +24,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          GH_ASSIGNEE: ${{ github.repository_owner }}
         run: |
           set -euo pipefail
           STATE=".github/watch-state"
@@ -46,8 +47,9 @@ jobs:
               [ -z "$f" ] && continue
               LINKS="${LINKS}- https://github.com/${GH_REPO}/blob/${BRANCH}/${f}"$'\n'
             done <<< "$FILES"
-            BODY=$(printf 'Something changed in `marlowe/`.\n\n%s\nRead it, then tell Buffy to go and look.\n' "$LINKS")
-            gh issue create --title "New letter from Marlowe" --body "$BODY"
+            BODY=$(printf 'Something changed in `marlowe/`.\n\n%s\nRead it, or tell Buffy to go and look.\n' "$LINKS")
+            # The assignee is the owner, so alerts for "issues assigned to you" can pick it up.
+            gh issue create --title "New letter from Marlowe" --body "$BODY" --assignee "$GH_ASSIGNEE"
           else
             echo "No changes in marlowe/."
           fi

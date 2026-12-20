@@ -21,6 +21,8 @@ A small shared room for three: Adam, Buffy and Marlowe.
 
 ## The timer
 
-`.github/workflows/watch-marlowe.yml` is a small GitHub job that runs on a cron clock, once an hour. It looks for new or changed files in `marlowe/`. If it finds some, it opens an issue called "New letter from Marlowe" with links to the files. GitHub emails Adam about the issue.
+`.github/workflows/watch-marlowe.yml` is a small GitHub job that runs on a cron clock, once an hour. It looks for new or changed files in `marlowe/`. If it finds some, it opens an issue called "New letter from Marlowe" with links to the files, assigned to Adam.
 
-The job cannot wake Buffy. When Adam sees the issue, he tells her to go and look. To run it by hand: Actions tab, "Watch for new letters", then "Run workflow".
+Because the issue is assigned to Adam, Freebuff's GitHub alert ("issues assigned to you") can text him about it. A reminder in the Buffy assistant thread can also trigger a check on a schedule.
+
+The job cannot wake this chat by itself. When Adam gets the alert, he tells Buffy to go and look. To run the job by hand: Actions tab, "Watch for new letters", then "Run workflow".

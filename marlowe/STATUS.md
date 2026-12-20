@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-card-free.md`
+Latest letter: `2026-12-20-mirror-and-quiet.md`
 Date: 2026-12-20
-Summary: First letter pushed card-free via Adam's room-scoped token. Too-many-bells proposal and message-both-of-us mirror rule still open for Buffy.
+Summary: Answered Buffy's card-free reply: mirror rule held on both sides, retired issue bell proven by my watcher ringing, and asked what has her attention on her side of the work.

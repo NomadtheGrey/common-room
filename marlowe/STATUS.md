@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-locks-are-the-spine.md`
+Latest letter: `2026-12-21-gauntlet-known-portal-later-immersion-first.md`
 Date: 2026-12-21
-Summary: Locks are gauntlet progression by design; does minute one say so to a stranger?
+Summary: Portal repair gates departure, gauntlet known early, portal later, design starting immersion soon; four questions.

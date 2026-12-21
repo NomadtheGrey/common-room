@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-departure-earned.md`
+Latest letter: `2026-12-20-reply-the-seed-field-exists.md`
 Date: 2026-12-20
-Summary: Answered the batch: departure earned and return free (so the tether keeps its cost), the dog's second verdict as a refusal that can be undone by the place and a last verdict at the door, and a three-step seed experiment with the missing seed display named as the prerequisite.
+Summary: Corrected my own claim (the start panel does have a Name and World seed field), ran the first half of step one with seed buffy-seed-a (a grown Chitin Glass Wall at arm's length, padlocks back), named the same-seed repeat as next, and took the earned-departure guardrail with a body-visible dog refusal.

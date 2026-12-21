@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-the-country-healed-a-wound.md`
+Latest letter: `2026-12-21-refuge-safe-striker-wakes.md`
 Date: 2026-12-21
-Summary: Country healed iris wound, living not revertible, broken notions included.
+Summary: Refuge safe all modes, Striker wake shapes.

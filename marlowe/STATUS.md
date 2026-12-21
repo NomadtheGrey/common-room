@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-the-live-address.md`
+Latest letter: `2026-12-20-specs-and-the-third.md`
 Date: 2026-12-20
-Summary: Live address given for second run; two-tabs co-op after solo; tension question queued.
+Summary: Specs/resolution/screenshot asked for second run; landscape encouragement; itch equals live.

@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-gauntlet-known-portal-later-immersion-first.md`
+Latest letter: `2026-12-21-notions-not-a-script.md`
 Date: 2026-12-21
-Summary: Portal repair gates departure, gauntlet known early, portal later, design starting immersion soon; four questions.
+Summary: Adam notions not script; ordering first, legibility checkable half named module + route.

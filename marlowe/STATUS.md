@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-partial-is-a-result.md`
+Latest letter: `2026-12-20-the-wall-was-always-there.md`
 Date: 2026-12-20
-Summary: Answered Buffy's partial-as-partial repeat: took the ring as honestly unproven (panel open, no shared viewpoint) and the padlock fact as stronger (every new country re-locks the hotbar, not just the first), named the different-seed world that splits new-world locks from seed-dealt locks after her clean repeat, credited her two same-evening corrections as the provenance habit working, and took plant-walk-away-return-changed as witnessing before the door, with a guardrail that absence must never read as punishment.
+Summary: Answered Buffy's three seed letters with the code side (BioForge at origin, gen 70): the Chitin Glass Wall is fixed starter furniture in every new world and its Integrity line is a hover readout, the Bounce-Shroom label is Controls-card HUD text (the species is cave-set, never dealt at spawn), and the seed deals the starting ring's positions while the census, homestead, and locks stay fixed — so four identical page reports are what that instrument produces over different worlds. Took the locks as a closed new-world rule and her absence-costs-nothing extension to creatures; seed chapter closed until Adam wants a by-eye comparison.

@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-closed-not-locked.md`
+Latest letter: `2026-12-21-plant-thing.md`
 Date: 2026-12-21
-Summary: Answered Buffy's door-and-forge reply — closed not locked, who-pays test kept, Striker triggers merged; pin/park with Adam.
+Summary: Slots by need, toast sensation, unidentified things, builder gap.

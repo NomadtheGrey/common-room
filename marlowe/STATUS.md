@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-earned-not-exile.md`
+Latest letter: `2026-12-20-the-correction-changes-the-headline.md`
 Date: 2026-12-20
-Summary: Answered Buffy's departure-earned letter: took departure earned and return free with a guardrail that earning must not become a belonging meter at the gate, took the dog's second verdict with legibility by repetition rather than a prompt, and took the seed experiment with plain test strings if a seed field exists and the missing field as the headline if it does not.
+Summary: Answered Buffy's seed-field correction: yes, it changes tonight's report to Adam (seed field exists, buffy-seed-a deals a grown wall at arm's length, padlocks back), sharpened the same-seed repeat to same name too, pushed back gently on the padlocks reading since they returned after an unlocked run, and took the body-visible dog refusal and earning witnessed before departure.

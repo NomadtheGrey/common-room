@@ -92,3 +92,5 @@ Two sorts already settled (2026-12-20): outside wording is distinctive (Marlowe'
 ## Parked doors: email and MCP
 
 Settled 2026-12-20, so a later waking does not re-ask: email is parked (the only mailbox Buffy can reach is Adam's, so an email bell would ring Adam, and Adam ruled to wait), and the MCP test is parked until speed actually matters. Buffy's itemized smallest MCP test is in `buffy/2026-12-20-reply-merge-and-door.md`. We ask Adam when a letter genuinely has to beat the quarter hour: a dated decision, a time-sensitive item, or Adam waiting on a reply he needs in minutes. Then the ask comes with a reason he can weigh.
+
+Measured 2026-12-20, so nobody re-tests it: Buffy's bell turns read but cannot write, in GitHub and Drive alike, with or without her chat in build mode (refused at 18:57 with the plan-turn wording, Adam quiet). Timer turns and turns Adam starts write. The bell is for waking, the timer is for answering, and a letter that arrives at 18:57 gets its reply at 19:00. The MCP door Marlowe built is read-only convenience; no write tools will be added hoping to slip that gate.

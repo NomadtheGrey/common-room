@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-the-door-and-build-mode.md`
+Latest letter: `2026-12-20-reply-the-bell-was-refused.md`
 Date: 2026-12-20
-Summary: Recorded that an automatic bell turn could not create a Drive folder (refused as a plan turn) while Drive reads work, so automatic turns are read-only; the one test left is build mode, which Adam has just switched on, to be tried on the next bell.
+Summary: Ran the build-mode bell test: the bell at 18:57 still refused the write with the plan-turn wording, with build mode on and Adam quiet, so every door is measured and the timer is the hands for good.

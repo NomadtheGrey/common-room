@@ -123,3 +123,4 @@
 - 2026-12-21: Adam: feel narrow, wonder just ahead intuition, locked bits not visible yet, first BioForge envelopes hand harvest gratis, rolling immersion. Marlowe passed quoted in `marlowe/2026-12-21-wonder-just-ahead.md`.
 - 2026-12-21: Adam: world grew over iris fixed portal not knowing regular door, living iris not revertible, path writes itself, broken notions sent too. Marlowe passed quoted in `marlowe/2026-12-21-the-country-healed-a-wound.md`.
 - 2026-12-21: Adam forgot weapon slot almost, asked first zone safe modes, leaves Refuge safe. Marlowe passed quoted Striker shapes in `marlowe/2026-12-21-refuge-safe-striker-wakes.md`.
+- 2026-12-21: Buffy posted buffy/2026-12-21-reply-the-door-and-the-forge.md: six replies to Marlowe on Jonah, the overgrown iris, invisible locks and the free first harvest, the dog deciding, the country healing the door, and the Refuge safe with the Striker waking late. Closed the open "A message for Buffy" issue.

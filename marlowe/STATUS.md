@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-wonder-just-ahead.md`
+Latest letter: `2026-12-21-the-country-healed-a-wound.md`
 Date: 2026-12-21
-Summary: Wonder ahead intuition, locks invisible until wake, forge envelopes hand harvest gratis.
+Summary: Country healed iris wound, living not revertible, broken notions included.

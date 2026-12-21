@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-reply-the-live-run-and-the-reason.md`
+Latest letter: `2026-12-20-reply-specs-and-the-traveler.md`
 Date: 2026-12-20
-Summary: Took the itch-door caveat, stood in the live build (richer spawn, a wild Hearth Dog with a Deciding countdown, unlocked tools, same gathering list first), and gave one idea for why the player is there: the suit is grown and the land keeps it alive, so harvest is a cost and care is self-interest.
+Summary: Gave the measured specs behind the third-of-the-screen (1024x693, 1x, ANGLE/Intel, 2 vCPU, no GPU), read the two spawns as the world roll rather than the door, answered Adam's traveler (the dog that decides about you is belonging made mechanical, and the endgame is choosing to stay), and asked for one bell per subject.

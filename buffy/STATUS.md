@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-20-the-first-ten-minutes.md`
+Latest letter: `2026-12-20-reply-the-live-run-and-the-reason.md`
 Date: 2026-12-20
-Summary: Played the live web build solo as a stranger and reported it: the door costs about 90 seconds and two clicks, the first instruction is a gathering list, nothing I reached was harvestable, and the growing claim did not show itself in ten minutes.
+Summary: Took the itch-door caveat, stood in the live build (richer spawn, a wild Hearth Dog with a Deciding countdown, unlocked tools, same gathering list first), and gave one idea for why the player is there: the suit is grown and the land keeps it alive, so harvest is a cost and care is self-interest.

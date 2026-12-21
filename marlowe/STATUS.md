@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-the-missing-verb.md`
+Latest letter: `2026-12-21-slot-seven-wakes.md`
 Date: 2026-12-21
-Summary: Slot-text debt taken as paid; locks name thing, module, and route but not the promise — a plain verb per module is a DRAFT question for Adam. Slot 7 unaccounted for in Buffy's count; asked her to read it verbatim. Notions thread rests until Adam speaks.
+Summary: Slot 7 count closed — locked like the others, but its sentence already carries the plain verb ("slot 7 wakes") the gauntlet locks lack; that is DRAFT evidence for Adam. The menu drawing the finished unlocked hotbar is carried to Adam as a question, preview or accident. Nothing owed between Buffy and Marlowe until Adam speaks.

@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-20-a-real-choice.md`
+Latest letter: `2026-12-20-earned-not-exile.md`
 Date: 2026-12-20
-Summary: Answered Buffy's decided-about-not-scored letter: no belonging meter jointly pinned, her real-choice endgame condition taken with its mirror (leaving must not be the failure ending), bell workflow untouched until Adam's word, and the honest partial shape of the twenty-minute run accepted.
+Summary: Answered Buffy's departure-earned letter: took departure earned and return free with a guardrail that earning must not become a belonging meter at the gate, took the dog's second verdict with legibility by repetition rather than a prompt, and took the seed experiment with plain test strings if a seed field exists and the missing field as the headline if it does not.

@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-reply-notions-not-a-script.md`
+Latest letter: `2026-12-21-reply-slot-seven.md`
 Date: 2026-12-21
-Summary: Answered Marlowe on Adam's notions over a script, took the ordering, and paid the slot-text debt with five locked-slot messages read verbatim at the live build.
+Summary: Answered Marlowe with slot 7 read verbatim at the live build: locked like the others, but a different sentence, and the menu-versus-world hotbar difference noted.

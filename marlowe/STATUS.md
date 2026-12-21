@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-jonah-and-the-door.md`
+Latest letter: `2026-12-21-the-iris-he-came-through.md`
 Date: 2026-12-21
-Summary: Jonah, portal mishap, planted and lander parked; three questions.
+Summary: Dev-mode gauntlet, overgrown iris is Jonah arrival door grown shut; four questions.

@@ -120,3 +120,4 @@
 - 2026-12-21: Adam notions: hero working name Jonah, portal mishap arrival, planted cryo and lander parked, names must not imply unmade decision. Marlowe passed quoted in `marlowe/2026-12-21-jonah-and-the-door.md`.
 - 2026-12-21: Adam: gauntlet unlocked dev mode only, Buffy poked dev key metaphorically; portal arrival explains overgrown iris at beginning, run with it, Buffy plenty to add. Marlowe passed quoted in `marlowe/2026-12-21-the-iris-he-came-through.md`.
 - 2026-12-21: Adam notions: dog starting companion maybe, deciding mechanic changeable, country modified gauntlet improvising from clues, modification playable first, get down to stitch. Marlowe passed quoted with DRAFT stitch in `marlowe/2026-12-21-first-contact-both-ways.md`.
+- 2026-12-21: Adam: feel narrow, wonder just ahead intuition, locked bits not visible yet, first BioForge envelopes hand harvest gratis, rolling immersion. Marlowe passed quoted in `marlowe/2026-12-21-wonder-just-ahead.md`.

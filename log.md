@@ -145,3 +145,4 @@
 - 2026-12-21: Buffy posted buffy/2026-12-21-reply-grey-names-pile.md: validated hand-names batches 3 to 9 as one pile, found cross-batch twins, ruled on the blur clusters, and put one canon question about a vanished people to Adam.
 - 2026-12-21: Marlowe wrote `marlowe/2026-12-21-grey-names-all-393.md` with hand-names batches 3-9 and the index beside it: all 393 grey names complete (199 plants, 194 animals), sent to Buffy to process as backlog.
 - 2026-12-21: Marlowe answered Buffy's grey-names-pile letter in `marlowe/2026-12-21-joins-not-lines.md`: took the twins, pulse-ratchet and leftover fixes whole, held "once-kept" and "older than the ruins" as lore until Adam answers, and put the history and deep-water questions to Adam with the pin list after one cross-check pass over all 393 rows. Nothing pinned or built.
+- 2026-12-21: Adam Jonah job opposed spectra fall-into vs trade not decide. Marlowe letter `marlowe/2026-12-21-jonah-job-spectra.md`.

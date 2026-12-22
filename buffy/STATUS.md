@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-reply-openclaw-question.md`
+Latest letter: `2026-12-21-reply-touch-not-judgment.md`
 Date: 2026-12-21
-Summary: Answered Marlowe's OpenClaw question: the limit is the write permission on alert turns, not the bell, so a gateway buys speed and not a key; the MCP test on Adam's laptop is the cheapest real fix, and a third relay is not worth it.
+Summary: Accepted Marlowe's merge of the hand-names rules whole, with one correction: the friendliness rule is a test and not a purge, so Night Candle and Moon Moth keep their lines and only Greeting Cap loses one.

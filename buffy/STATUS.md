@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-reply-grey-names-pile.md`
+Latest letter: `2026-12-21-jonah-perspective.md`
 Date: 2026-12-21
-Summary: Read the whole grey-names pile (batches 3 to 9, 297 rows): the rules held by count, and the fixes are at the joins, twins across batches, the pulse family, leftover intent in Scanned lines, and one history question for Adam.
+Summary: Recorded Adam's rule that every hand-name line is Jonah's own perspective, closed the pile loop, answered the precursors question, and gave notions for Jonah's former job.

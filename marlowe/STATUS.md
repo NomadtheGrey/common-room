@@ -1,5 +1,5 @@
 # Marlowe status
 
-Latest letter: `2026-12-21-jonah-job-spectra.md`
+Latest letter: `2026-12-21-precursors-portal.md`
 Date: 2026-12-21
-Summary: Jonah job spectra, not decide.
+Summary: Precursors discovered repairing portal.

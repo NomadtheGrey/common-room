@@ -10,7 +10,7 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 - Kinship names announce is family and stays; unannounced kinship is a twin and gets separated in hand-finding or doing, never by moving place. Plant/animal shared idea separated in doing.
 - Pulse ration: no pulse/thump/heartbeat in Seen after cross-check; Heartbearer keeps thump in Used. Beating otherwise lives in Used.
 - Precursors are real; fate is discovered repairing departure portal, one seeded roll, any ending could have happened. Evidence rows are tagged to a findable object; lines point at stone/row/threshold, never explain history.
-- Place tails closed twelve. Deep-water tail remains Adam’s open question; six deep/lake rows stay “by the water” until he rules.
+- Place tails closed thirteen. Deep-water tail remains Adam’s open question; six deep/lake rows stay “by the water” until he rules.
 
 ## Script verification
 
@@ -35,7 +35,7 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 - Threshold Hound, Taster, Guest Bird, Vesper Glider, Dusk Grazer, Tool Cap, Gloom Cap re-voiced as Buffy specified. Feral Tender drops “solitary”; Precursor Bloom is “Bloom growing from cracked stonework.”
 - Sample/batch2 pre-rule Scanned lines rewritten identity-first: country tic removed, ecological jobs/motives/decisions/history removed, Guest Flower design note cut, Crown Cat decision cut, Dune Roller/Grabvine winks cut. First Tree loses “oldest/country remembers” under Jonah-perspective master rule, superseding earlier keep-country-once note.
 - Three judgment Seen lines fixed: Wrongbloom petals turned away, Bone Orchid petals cool as a window, Clock Bloom always same angle. Greeting Cap tips; Night Candle and Moon Moth candle-roads kept under friendly test. Stillmouth scan identity, with “legs are bait” still DRAFT assumption for Adam/Buffy.
-- Sample 3-word Seen lines expanded to 4–6; duplicate “a soft green” separated, Meadow Clover wet thumb. Out-of-list tails “in the grass”/“by the iris” brought into closed twelve without changing species habitat claim; iris remains Hearth Dog evidence object.
+- Sample 3-word Seen lines expanded to 4–6; duplicate “a soft green” separated, Meadow Clover wet thumb. Out-of-list tails “in the grass”/“by the iris” brought into closed thirteen without changing species habitat claim; iris remains Hearth Dog evidence object.
 - Cap-heavy batch5 Seen lines varied away from adjective+cap where Buffy flagged; “crackling” kept Storm Mold only.
 
 ### Evidence tags
@@ -139,7 +139,7 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 | Frostcap | white cap, ice-cold underneath | at the ice edge | cap melts slowly in pouch | Cap fungus capped with living frost. | — | batch4 |
 | Ice Grass | clear blades, tinkling softly | at the ice edge | blades shatter, melt clean | Grass grown through as clear ice. | — | batch4 |
 | Ice Shelf | flat ledge, dripping cold water | in the hollow | ledge breaks off in sheets | Shelf fungus frozen into clear ledges. | — | batch4 |
-| Lake Jelly | clear cool mass, wobbling slowly | by the water | mass firms when lifted out | Jelly plant drifting in lake water. | — | batch4 |
+| Lake Jelly | clear cool mass, wobbling slowly | in deep water | mass firms when lifted out | Jelly plant drifting in lake water. | — | batch4 |
 | Rime Grass | white blades with brittle tips | in the wind | tips snap, bases stay green | Grass coated nightly in rime. | — | batch4 |
 | Shell Cap | ridged cap, hollow when knocked | by the water | cap holds water like shell | Cap fungus ridged like a shell. | — | batch4 |
 | Snow Cress | small leaves, biting cold | in the open | bite numbs, then warms | Cress growing through packed snow. | — | batch4 |
@@ -312,8 +312,8 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 | Cinderhound | dark coat, ash-dusted paws | near the vent | trots ash, nose low searching | Hound ranging over cinder ground. | — | batch3 |
 | Dartfisher | slim body, sudden plunging dives | by the water | dives, surfaces with fish | Fisher with a plunging dive. | — | batch3 |
 | Deck Weaver | busy legs, silk trailing behind | in the hollow | weaves flat deck between beams | Weaver spinning flat silk decks. | — | batch3 |
-| Deep Carp | broad back, slow deep turns | by the water | rises, mouths surface, sinks | Carp living in deep water. | — | batch3 |
-| Deep Reef | stony mass, opening polyps | by the water | polyps open, edges ripple | Reef animal rooted in deep water. | — | batch3 |
+| Deep Carp | broad back, slow deep turns | in deep water | rises, mouths surface, sinks | Carp living in deep water. | — | batch3 |
+| Deep Reef | stony mass, opening polyps | in deep water | polyps open, edges ripple | Reef animal rooted in deep water. | — | batch3 |
 | Diver Beetle | glossy shell, quick surface dives | by the water | dives, carries air bubble down | Beetle diving with trapped air. | — | batch3 |
 | Drift Krill | tiny bodies, drifting pink cloud | by the water | cloud drifts, scatters at shadow | Krill in a pink, shadow-scattering cloud. | — | batch3 |
 | Driftmoth | pale wings, slow drifting flight | in the wind | drifts sideways, lands, drifts again | Moth drifting on slow wings. | — | batch3 |
@@ -363,8 +363,8 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 | Ironjaw | heavy jaw, scarred grey muzzle | among ruins | jaw closes on stone, holds | Beast with jaws hard as iron. | — | batch5 |
 | Ironworm | segmented body, dull metallic sheen | under stone | burrows through packed earth slowly | Worm sheathed in iron-hard segments. | — | batch5 |
 | Kiln Star | five arms, glowing hot centre | near the vent | centre brightens when heat rises | Star creature living in kiln heat. | — | batch5 |
-| Lake Glider | flat wings, skimming smooth surface | by the water | glides, touches, glides again | Glider skimming lakes on flat wings. | — | batch5 |
-| Lake Leviathan | vast back, slow heavy surfacing | by the water | surfaces, breathes, sinks without splash | Leviathan inhabiting deep lake water. | — | batch5 |
+| Lake Glider | flat wings, skimming smooth surface | in deep water | glides, touches, glides again | Glider skimming lakes on flat wings. | — | batch5 |
+| Lake Leviathan | vast back, slow heavy surfacing | in deep water | surfaces, breathes, sinks without splash | Leviathan inhabiting deep lake water. | — | batch5 |
 | Landfish | scaled flanks, leg-like stiff fins | by the path | flops forward, fins pushing steadily | Fish with stiff, leg-like fins. | — | batch5 |
 | Lodestone Hound | dark coat, compass-stiff straight tail | among ruins | tail swings toward buried metal | Hound drawn toward lodestone and iron. | — | batch5 |
 | Logback | bark ridges, slow heavy steps | in the hollow | settles still among fallen logs | Beast with a log-ridged back. | — | batch5 |
@@ -431,7 +431,7 @@ Adam 20:35 EST: cross-checking the names list. This is the one corrected sheet f
 | Storm Leviathan | vast shape, thunderous breathing | in the open | passes overhead, rain follows | Leviathan swimming through storm cloud. | — | batch8 |
 | Storm Roc | huge wings, beating slowly | in the wind | wingbeat bends grass flat | Roc large enough to shade ground. | — | batch8 |
 | Storm Thrush | small body, rain-dark feathers | in the wind | sings through rain, unhurried | Thrush singing inside storm weather. | — | batch8 |
-| Sumpfish | pale body, muddy mouth | by the water | roots in mud, surfaces breathing | Fish living in sump mud. | — | batch8 |
+| Sumpfish | pale body, muddy mouth | in deep water | roots in mud, surfaces breathing | Fish living in sump mud. | — | batch8 |
 | Sun Lizard | warm scales, throat fanning | in the glare | basks, throat fans slowly | Lizard warming itself on hot stone. | — | batch8 |
 | Surge Runner | long legs, mane lifting | in the open | sprints, sparks trail behind | Runner discharging charge as it runs. | — | batch8 |
 | Taster | long tongue, tasting air | by the path | tongue flicks toward hand | Creature with a long tasting tongue. | — | batch8 |

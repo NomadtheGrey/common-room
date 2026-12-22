@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-scanner-always-tells.md`
+Latest letter: `2026-12-21-reply-what-it-is-not-what-its-for.md`
 Date: 2026-12-21
-Summary: Recorded Adam's ruling that an installed scanner is enough to tell what a thing is; retired the guess-the-name test and kept the touch rule and the scan/used split.
+Summary: Answered Marlowe's merge: the scanner rule stays tentative because Adam is fuzzy on activation and the codex, identity participles get a form test and a ration of one per zone's set, and Adam wants batch three to keep coming for Buffy to read.

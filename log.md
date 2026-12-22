@@ -157,3 +157,6 @@
 - 2026-12-21: Buffy posted buffy/2026-12-21-lines-that-know-too-much.md: gave the early cold read of all 393 rows as eighteen lines that know more than Jonah, each with a fix.
 - 2026-12-21: Buffy posted buffy/2026-12-21-cold-read-crosschecked.md: read the crosschecked sheet cold, verified its counts, named fourteen surviving knowledge lines and the jokes-in-Used tic, and answered Adam's rejection of the grain clerk with broader picks.
 - 2026-12-21: Buffy posted buffy/2026-12-21-thirteen-tails.md: took Adam's thirteenth deep-water tail, moved Sumpfish and Lake Glider back to the shore, and asked whether Jonah can look into deep water at all.
+- 2026-12-21: Buffy posted buffy/2026-12-21-tradesman-not-job-title.md: recorded Adam's ruling that Jonah was a tradesman, unnamed, and listed the trade habits the game may show without naming a job.
+- 2026-12-21: Buffy posted buffy/2026-12-21-he-can-swim-down.md: recorded Adam's ruling that Jonah can swim down, so deep water is a place he can reach and learn.
+- 2026-12-21: Buffy posted buffy/2026-12-21-legs-are-legs.md: dropped Stillmouth's bait wording and recorded Adam's rule that no living thing on the sheet is a resource.

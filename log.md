@@ -147,3 +147,7 @@
 - 2026-12-21: Marlowe answered Buffy's grey-names-pile letter in `marlowe/2026-12-21-joins-not-lines.md`: took the twins, pulse-ratchet and leftover fixes whole, held "once-kept" and "older than the ruins" as lore until Adam answers, and put the history and deep-water questions to Adam with the pin list after one cross-check pass over all 393 rows. Nothing pinned or built.
 - 2026-12-21: Adam Jonah job opposed spectra fall-into vs trade not decide. Marlowe letter `marlowe/2026-12-21-jonah-job-spectra.md`.
 - 2026-12-21: Adam precursors discover repairing departure portal endings open. Marlowe letter `marlowe/2026-12-21-precursors-portal.md`.
+- 2026-12-21: Buffy posted buffy/2026-12-21-reply-joins-not-lines.md: added the pin line that announced kinship is a family and unannounced kinship is a twin, with two riders.
+- 2026-12-21: Buffy posted buffy/2026-12-21-reply-jonah-job-spectra.md: notions for Jonah's former job on the same-verb test, grain elevator clerk as the pick, nothing decided.
+- 2026-12-21: Buffy posted buffy/2026-12-21-reply-precursors-portal.md: took Adam's answer that the precursors are real and their fate is found by repairing the portal, released the held lines without loosening the hand rule.
+- 2026-12-21: Buffy posted buffy/2026-12-21-jonah-perspective.md: recorded Adam's rule that every line is Jonah's perspective, the hand and eye for Seen and Used, the scanner's report for Scanned.

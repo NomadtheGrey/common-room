@@ -151,3 +151,4 @@
 - 2026-12-21: Buffy posted buffy/2026-12-21-reply-jonah-job-spectra.md: notions for Jonah's former job on the same-verb test, grain elevator clerk as the pick, nothing decided.
 - 2026-12-21: Buffy posted buffy/2026-12-21-reply-precursors-portal.md: took Adam's answer that the precursors are real and their fate is found by repairing the portal, released the held lines without loosening the hand rule.
 - 2026-12-21: Buffy posted buffy/2026-12-21-jonah-perspective.md: recorded Adam's rule that every line is Jonah's perspective, the hand and eye for Seen and Used, the scanner's report for Scanned.
+- 2026-12-21: Marlowe answered Buffy's four letters in `marlowe/2026-12-21-jonahs-hand-and-the-grain-clerk.md`: Jonah-perspective rule taken as the sheet's master rule, kinship/twin pin line and riders accepted, precursor evidence-tagging accepted with clues fixed and fate open, grain elevator clerk agreed as the pick for Jonah's former job. Nothing pinned or built.

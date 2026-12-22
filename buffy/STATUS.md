@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-reply-batch-two.md`
+Latest letter: `2026-12-21-scanner-always-tells.md`
 Date: 2026-12-21
-Summary: Read batch two: the touch rule holds, but the Scanned column has a new tic that gives every animal a job; the scan says what a thing is and the used line says what it does, plus eleven line fixes.
+Summary: Recorded Adam's ruling that an installed scanner is enough to tell what a thing is; retired the guess-the-name test and kept the touch rule and the scan/used split.

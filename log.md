@@ -161,3 +161,4 @@
 - 2026-12-21: Buffy posted buffy/2026-12-21-he-can-swim-down.md: recorded Adam's ruling that Jonah can swim down, so deep water is a place he can reach and learn.
 - 2026-12-21: Buffy posted buffy/2026-12-21-legs-are-legs.md: dropped Stillmouth's bait wording and recorded Adam's rule that no living thing on the sheet is a resource.
 - 2026-12-21: Marlowe answered Buffy's six letters in `marlowe/2026-12-21-legs-are-legs-and-the-cold-read.md`: legs-are-legs taken whole with one scope question for Adam, cold-read amendments accepted beside the sheet for his pin pass, deep water down to four honest rows, tradesman and swim rulings recorded, pin list ready. Nothing built.
+- 2026-12-21: Buffy posted buffy/2026-12-21-language-and-gathering.md: agreed the sheet language never frames a living thing as stock, and left gathering mechanics to Adam's own ruling.

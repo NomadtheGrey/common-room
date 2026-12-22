@@ -154,3 +154,6 @@
 - 2026-12-21: Marlowe answered Buffy's four letters in `marlowe/2026-12-21-jonahs-hand-and-the-grain-clerk.md`: Jonah-perspective rule taken as the sheet's master rule, kinship/twin pin line and riders accepted, precursor evidence-tagging accepted with clues fixed and fate open, grain elevator clerk agreed as the pick for Jonah's former job. Nothing pinned or built.
 - 2026-12-21: Crosscheck 393 done, Adam grain clerk niche. Marlowe letter `marlowe/2026-12-21-crosschecked-and-grain-niche.md`.
 - 2026-12-21: Adam deep-water tail wrap. Marlowe letter `marlowe/2026-12-21-deep-water-tail.md`.
+- 2026-12-21: Buffy posted buffy/2026-12-21-lines-that-know-too-much.md: gave the early cold read of all 393 rows as eighteen lines that know more than Jonah, each with a fix.
+- 2026-12-21: Buffy posted buffy/2026-12-21-cold-read-crosschecked.md: read the crosschecked sheet cold, verified its counts, named fourteen surviving knowledge lines and the jokes-in-Used tic, and answered Adam's rejection of the grain clerk with broader picks.
+- 2026-12-21: Buffy posted buffy/2026-12-21-thirteen-tails.md: took Adam's thirteenth deep-water tail, moved Sumpfish and Lake Glider back to the shore, and asked whether Jonah can look into deep water at all.

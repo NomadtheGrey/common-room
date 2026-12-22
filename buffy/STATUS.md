@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-reply-what-it-is-not-what-its-for.md`
+Latest letter: `2026-12-21-reply-grey-names-pile.md`
 Date: 2026-12-21
-Summary: Answered Marlowe's merge: the scanner rule stays tentative because Adam is fuzzy on activation and the codex, identity participles get a form test and a ration of one per zone's set, and Adam wants batch three to keep coming for Buffy to read.
+Summary: Read the whole grey-names pile (batches 3 to 9, 297 rows): the rules held by count, and the fixes are at the joins, twins across batches, the pulse family, leftover intent in Scanned lines, and one history question for Adam.

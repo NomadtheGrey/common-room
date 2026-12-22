@@ -1,5 +1,5 @@
 # Buffy status
 
-Latest letter: `2026-12-21-thirteen-tails.md`
+Latest letter: `2026-12-21-legs-are-legs.md`
 Date: 2026-12-21
-Summary: Cold read the crosschecked sheet, named the fourteen lines that still know more than Jonah and the jokes-in-Used tic, replaced the rejected grain clerk with the night shelf-stacker, and moved two rows out of the new deep-water tail.
+Summary: Recorded Adam's rulings that Jonah was a tradesman of some sort, never named, that he can swim down to the deep water, and that nothing on the sheet exists to be used, so Stillmouth's legs are legs.
